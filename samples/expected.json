@@ -1,0 +1,44 @@
+[
+  {
+    "file": "line_0.png",
+    "truth": "assuredness \" Bella Bella Marie \" ( Parlophone ) , a lively song that changes tempo mid-way .",
+    "read": "assuredness \" Bella Bella Marie \" ( Parlophone ) , a lively song that chonges tempo mid-way .",
+    "inputWidth": 1408,
+    "outputSteps": 352
+  },
+  {
+    "file": "line_1.png",
+    "truth": "I don't think he will storm the charts with this one , but it 's a good start .",
+    "read": "I don't thinu he will storm the charts with this one , but it 's a good start .",
+    "inputWidth": 1280,
+    "outputSteps": 320
+  },
+  {
+    "file": "line_2.png",
+    "truth": "CHRIS CHARLES , 39 , who lives in Stockton-on-Tees , is an accountant .",
+    "read": "CHRIS CHARLES , 39 , who lives in Stoculon-on - Tees , is an accourlant .",
+    "inputWidth": 1664,
+    "outputSteps": 416
+  },
+  {
+    "file": "line_3.png",
+    "truth": "Become a success with a disc and hey presto ! You 're a star ... . Rolly sings with",
+    "read": "Become a success with a dise and hey presto ! You 're a star.. Rolly sings with",
+    "inputWidth": 1408,
+    "outputSteps": 352
+  },
+  {
+    "file": "line_4.png",
+    "truth": "Tolch , as he is known in Tin Pan Alley , likes songs with a month in the title . He wrote",
+    "read": "Tolch , as he is unown in Tin Pan Alley , lines songs with a month in the title . He wrote",
+    "inputWidth": 1664,
+    "outputSteps": 416
+  },
+  {
+    "file": "line_5.png",
+    "truth": "\" My September Love , \" the big David Whitfield hit of 1956 .",
+    "read": "wMy Septemoer love \" , the big Dovid whitfield hit of 1956 .",
+    "inputWidth": 1408,
+    "outputSteps": 352
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "charset": " !\"#&'()*+,-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "blank": 0,
+  "height": 64,
+  "maxWidth": 1600,
+  "downsample": 4,
+  "padTo": 128,
+  "preprocessing": "grayscale -> resize to height 64 keeping aspect ratio (Pillow bilinear) -> width capped at maxWidth -> invert (255 - pixel) -> /255 -> zero-pad width up to a multiple of padTo",
+  "input": "image",
+  "output": "log_probs"
+}

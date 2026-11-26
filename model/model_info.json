@@ -7,5 +7,11 @@
   "padTo": 128,
   "preprocessing": "grayscale -> resize to height 64 keeping aspect ratio (Pillow bilinear) -> width capped at maxWidth -> invert (255 - pixel) -> /255 -> zero-pad width up to a multiple of padTo",
   "input": "image",
-  "output": "log_probs"
+  "output": "log_probs",
+  "correction": {
+    "maxDistance": 2,
+    "bonus": 6,
+    "prior": 0.25,
+    "keepKnown": false
+  }
 }

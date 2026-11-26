@@ -1,0 +1,16 @@
+{
+  "subset_300": {
+    "model": "CRNN (yours)",
+    "cer": 0.07297965915338098,
+    "wer": 0.2495884096147514
+  },
+  "full_test": {
+    "model": "CRNN full test",
+    "cer": 0.07141663017951677,
+    "wer": 0.23921175427094982
+  },
+  "cpu_ms_per_line": 151.13208770751953,
+  "parameters_millions": 6.23944,
+  "best_validation_cer": 0.04922279792746114,
+  "epochs": 40
+}

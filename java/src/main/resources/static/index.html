@@ -97,7 +97,29 @@
   .sent { margin-top: 12px; color: var(--muted); font-size: 13px; }
   .sent img { display: block; max-width: 100%; max-height: 70px; border: 1px solid var(--line); border-radius: 6px; margin-top: 4px; }
   .error { color: var(--warn); background: #fff7ed; border: 1px solid #fed7aa; padding: 10px 14px; border-radius: 10px; margin-top: 16px; }
-  .hidden { display: none; }
+  .hidden { display: none !important; }
+  .modes { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-bottom: 12px; }
+  .modes label { padding: 7px 14px; cursor: pointer; font-size: 14px; color: var(--muted); }
+  .modes input { display: none; }
+  .modes label:has(input:checked) { background: #eef2ff; color: var(--accent); font-weight: 600; }
+  .text.page { font-size: 21px; white-space: pre-line; }
+  .page-view { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+  @media (max-width: 720px) { .page-view { grid-template-columns: 1fr; } }
+  .photo { position: relative; align-self: start; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .photo img { display: block; width: 100%; }
+  .photo svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .photo polygon { fill: rgba(47, 91, 234, 0.07); stroke: var(--accent); stroke-width: 3; vector-effect: non-scaling-stroke; cursor: pointer; }
+  .photo polygon.on { fill: rgba(47, 91, 234, 0.22); stroke-width: 4; }
+  .photo text { fill: white; font: 600 13px system-ui, sans-serif; pointer-events: none; }
+  .photo .badge { fill: var(--accent); }
+  .page-lines { margin: 0; padding: 0; list-style: none; counter-reset: line; }
+  .page-lines li { counter-increment: line; padding: 8px 10px 8px 38px; border-radius: 8px; cursor: pointer; position: relative; }
+  .page-lines li::before { content: counter(line); position: absolute; left: 8px; top: 8px; width: 22px; height: 22px;
+    border-radius: 50%; background: var(--bg); color: var(--muted); font-size: 12px; display: grid; place-items: center; }
+  .page-lines li:hover { background: var(--bg); }
+  .page-lines li.on { background: #eef2ff; }
+  .page-lines li.on::before { background: var(--accent); color: white; }
+  .line-title { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin: 18px 0 0; font-weight: 600; }
   footer { margin-top: 28px; color: var(--muted); font-size: 13px; text-align: center; }
 </style>
 </head>
@@ -107,7 +129,7 @@
     <h1>Handwriting <span>OCR</span></h1>
     <div class="model" id="model">loading model…</div>
   </header>
-  <p class="subtitle">Write one line of English text, or upload a photo of one line. A CRNN trained from scratch reads it in Java (ONNX Runtime), then a dictionary fixes doubtful words.</p>
+  <p class="subtitle">Write a line of English text, or upload a photo of a line or a whole page. A CRNN trained from scratch reads it in Java (ONNX Runtime), then a dictionary fixes doubtful words.</p>
 
   <section class="card">
     <div class="tabs" role="tablist">
@@ -129,6 +151,10 @@
     </div>
 
     <div id="upload-panel" class="hidden">
+      <div class="modes" role="radiogroup" aria-label="What is in the photo">
+        <label><input type="radio" name="mode" value="line" checked> One line</label>
+        <label><input type="radio" name="mode" value="page"> Whole page</label>
+      </div>
       <label class="drop" id="drop">
         <input type="file" id="file" accept="image/png,image/jpeg" hidden>
         <span id="drop-text">Drop an image of <b>one line</b> of handwriting here, or click to choose</span>
@@ -143,6 +169,13 @@
     <div class="result">
       <h2>Text</h2>
       <div class="text" id="text"><span class="placeholder">—</span></div>
+
+      <div class="page-view hidden" id="page-view">
+        <div class="photo"><img id="page-img" alt="the uploaded page"><svg id="page-svg"></svg></div>
+        <ol class="page-lines" id="page-lines"></ol>
+      </div>
+      <div class="stats hidden" id="page-stats"></div>
+      <p class="line-title hidden" id="line-title"></p>
 
       <div class="grid hidden" id="details">
         <div>
@@ -267,11 +300,19 @@ $("read-draw").addEventListener("click", () => {
 
 // ---------------------------------------------------------------- upload
 let uploaded = null;
+const mode = () => document.querySelector('input[name="mode"]:checked').value;
+const DROP_HINT = {
+  line: "Drop an image of <b>one line</b> of handwriting here, or click to choose",
+  page: "Drop a photo of a <b>handwritten page</b> here, or click to choose<br><small>one column of lines, plain paper works best</small>",
+};
+document.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener("change", () => {
+  if (!uploaded) $("drop-text").innerHTML = DROP_HINT[mode()];
+}));
 function useFile(file) {
   if (!file) return;
   uploaded = file;
   const url = URL.createObjectURL(file);
-  $("drop-text").innerHTML = `<img src="${url}" alt="uploaded line">`;
+  $("drop-text").innerHTML = `<img src="${url}" alt="your image">`;
   $("read-upload").disabled = false;
 }
 $("file").addEventListener("change", e => useFile(e.target.files[0]));
@@ -279,21 +320,45 @@ const drop = $("drop");
 drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
 drop.addEventListener("dragleave", () => drop.classList.remove("over"));
 drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); useFile(e.dataTransfer.files[0]); });
-$("read-upload").addEventListener("click", () => uploaded && recognize(uploaded, URL.createObjectURL(uploaded)));
+$("read-upload").addEventListener("click", async () => {
+  if (!uploaded) return;
+  if (mode() === "line") {
+    recognize(uploaded, URL.createObjectURL(uploaded));
+  } else {
+    recognizePage(uploaded);
+  }
+});
+
+/** Phone photos: apply the camera's rotation flag and cap the size (12 MP is far more than needed). */
+async function preparePhoto(file) {
+  const bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
+  const scale = Math.min(1, 2400 / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  canvas.getContext("2d").drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", 0.92));
+  return { blob, url: URL.createObjectURL(blob), width: canvas.width, height: canvas.height };
+}
 
 // ---------------------------------------------------------------- calling the API
-async function recognize(blob, previewUrl) {
-  const buttons = [$("read-draw"), $("read-upload")];
-  buttons.forEach(b => b.disabled = true);
+async function call(endpoint, blob, filename) {
+  const form = new FormData();
+  form.append("image", blob, filename);
+  const response = await fetch(endpoint, { method: "POST", body: form });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(body.detail || `The server answered ${response.status}`);
+  return body;
+}
+
+async function busy(work) {
+  [$("read-draw"), $("read-upload")].forEach(b => b.disabled = true);
   $("error").classList.add("hidden");
+  $("text").className = "text";
   $("text").innerHTML = '<span class="placeholder">reading…</span>';
+  ["details", "stats", "sent", "page-view", "page-stats", "line-title"].forEach(id => $(id).classList.add("hidden"));
   try {
-    const form = new FormData();
-    form.append("image", blob, "line.png");
-    const response = await fetch("/api/recognize/line", { method: "POST", body: form });
-    const body = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(body.detail || `The server answered ${response.status}`);
-    show(body, previewUrl);
+    await work();
   } catch (err) {
     $("text").innerHTML = '<span class="placeholder">—</span>';
     $("error").textContent = err.message;
@@ -304,9 +369,79 @@ async function recognize(blob, previewUrl) {
   }
 }
 
-function show(result, previewUrl) {
-  $("text").textContent = result.text || "(nothing read)";
+function recognize(blob, previewUrl) {
+  return busy(async () => {
+    const result = await call("/api/recognize/line", blob, "line.png");
+    $("text").textContent = result.text || "(nothing read)";
+    show(result, previewUrl);
+  });
+}
 
+function recognizePage(file) {
+  return busy(async () => {
+    const photo = await preparePhoto(file);
+    const page = await call("/api/recognize/page", photo.blob, "page.jpg");
+    showPage(page, photo);
+  });
+}
+
+// ---------------------------------------------------------------- showing a page
+function showPage(page, photo) {
+  const text = $("text");
+  text.className = "text page";
+  text.textContent = page.lines.length ? page.text : "No lines of handwriting found. Try a sharper photo, closer to the page.";
+
+  $("page-img").src = photo.url;
+  const svg = $("page-svg");
+  svg.setAttribute("viewBox", `0 0 ${photo.width} ${photo.height}`);
+  svg.innerHTML = "";
+  const list = $("page-lines");
+  list.innerHTML = "";
+  const ns = "http://www.w3.org/2000/svg";
+  const badge = Math.max(14, photo.width / 70);
+
+  page.lines.forEach((line, i) => {
+    const poly = document.createElementNS(ns, "polygon");
+    poly.setAttribute("points", line.corners.map(p => `${p.x},${p.y}`).join(" "));
+    poly.addEventListener("click", () => selectLine(page, i));
+    svg.appendChild(poly);
+    const c = line.corners[0];
+    const circle = document.createElementNS(ns, "circle");
+    circle.setAttribute("cx", c.x); circle.setAttribute("cy", c.y); circle.setAttribute("r", badge);
+    circle.setAttribute("class", "badge");
+    svg.appendChild(circle);
+    const label = document.createElementNS(ns, "text");
+    label.setAttribute("x", c.x); label.setAttribute("y", c.y);
+    label.setAttribute("text-anchor", "middle"); label.setAttribute("dominant-baseline", "central");
+    label.setAttribute("font-size", badge * 1.2);
+    label.textContent = i + 1;
+    svg.appendChild(label);
+
+    const li = document.createElement("li");
+    li.textContent = line.recognition.text || "(nothing read)";
+    li.addEventListener("click", () => selectLine(page, i));
+    list.appendChild(li);
+  });
+
+  $("page-stats").innerHTML =
+    `<span>lines <b>${page.lines.length}</b></span>` +
+    `<span>page tilt <b>${page.skewDegrees.toFixed(1)}°</b></span>` +
+    `<span>finding lines <b>${page.segmentMs} ms</b></span>` +
+    `<span>total <b>${page.totalMs} ms</b></span>`;
+  ["page-view", "page-stats"].forEach(id => $(id).classList.remove("hidden"));
+  if (page.lines.length) selectLine(page, 0);
+}
+
+function selectLine(page, i) {
+  document.querySelectorAll("#page-svg polygon").forEach((p, k) => p.classList.toggle("on", k === i));
+  document.querySelectorAll("#page-lines li").forEach((li, k) => li.classList.toggle("on", k === i));
+  $("line-title").textContent = `Line ${i + 1}`;
+  $("line-title").classList.remove("hidden");
+  show(page.lines[i].recognition, null);
+}
+
+/** One line's details: letters with their confidence, dictionary fixes, timings. */
+function show(result, previewUrl) {
   // letters are grouped per word (never split across lines); real spaces between words can wrap
   const raw = $("raw");
   raw.innerHTML = "";
@@ -348,8 +483,11 @@ function show(result, previewUrl) {
     `<span>preprocess <b>${result.preprocessMs} ms</b></span>` +
     `<span>model <b>${result.inferenceMs} ms</b></span>` +
     `<span>dictionary <b>${result.correctionMs} ms</b></span>`;
-  $("sent-img").src = previewUrl;
-  ["details", "stats", "sent"].forEach(id => $(id).classList.remove("hidden"));
+  ["details", "stats"].forEach(id => $(id).classList.remove("hidden"));
+  if (previewUrl) {
+    $("sent-img").src = previewUrl;
+    $("sent").classList.remove("hidden");
+  }
 }
 </script>
 </body>

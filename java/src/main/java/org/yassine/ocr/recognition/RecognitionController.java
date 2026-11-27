@@ -32,6 +32,12 @@ public class RecognitionController {
         return model.readLine(readImage(file));
     }
 
+    /** A photo of a handwritten page (one column of lines) -> its lines, each read, top to bottom. */
+    @PostMapping(value = "/recognize/page", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+    public PageRecognition recognizePage(@RequestParam("image") MultipartFile file) throws IOException, OrtException {
+        return model.readPage(readImage(file));
+    }
+
     @GetMapping("/model")
     public Map<String, Object> modelInfo() {
         ModelInfo info = model.info();

@@ -35,6 +35,7 @@ public class HandwritingModel implements AutoCloseable {
     private final LinePreprocessor preprocessor;
     private final CtcDecoder decoder;
     private final WordCorrector corrector;       // null = no dictionary correction
+    private final LineSegmenter segmenter = new LineSegmenter();
 
     public HandwritingModel(@Value("${ocr.model-dir}") String modelDir) throws OrtException, IOException {
         long start = System.nanoTime();
@@ -82,6 +83,25 @@ public class HandwritingModel implements AutoCloseable {
         long t3 = System.nanoTime();
         return new Recognition(corrected.text(), decoded.text(), confidence, characters, corrected.changes(),
                 (t1 - t0) / 1_000_000, (t2 - t1) / 1_000_000, (t3 - t2) / 1_000_000);
+    }
+
+    /** A photo of a page: cut it into lines, read each one. */
+    public PageRecognition readPage(BufferedImage photo) throws OrtException {
+        long t0 = System.nanoTime();
+        LineSegmenter.Result segmented = segmenter.segment(photo);
+        long t1 = System.nanoTime();
+        List<PageRecognition.Line> lines = new ArrayList<>();
+        StringBuilder text = new StringBuilder();
+        for (LineSegmenter.Line line : segmented.lines()) {
+            Recognition recognition = readLine(line.image());
+            if (recognition.text().isBlank()) {
+                continue;                                  // a smudge the model sees no letters in
+            }
+            lines.add(new PageRecognition.Line(line.corners(), recognition));
+            text.append(text.isEmpty() ? "" : "\n").append(recognition.text());
+        }
+        return new PageRecognition(text.toString(), lines, segmented.skewDegrees(),
+                (t1 - t0) / 1_000_000, (System.nanoTime() - t0) / 1_000_000);
     }
 
     public ModelInfo info() {

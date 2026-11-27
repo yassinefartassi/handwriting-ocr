@@ -30,6 +30,7 @@ from ocr_model import preprocess, to_batch
 BLANK = 0
 MIN_COUNT = 1                 # a word must appear this many times in train to enter the dictionary
 WORD = re.compile(r"^([^A-Za-z]*)([A-Za-z]+(?:'[A-Za-z]+)?)([^A-Za-z]*)$")   # punctuation | core | punctuation
+MIXED = re.compile(r"[a-z][A-Z]")   # "wMy": a capital after a small letter = usually a misread quote/mark, not a word
 
 
 # ---------------------------------------------------------------- dictionary
@@ -134,6 +135,9 @@ def prepare_line(log_probs, charset, char_index, lexicon, spell):
             words.append((text, None))
             continue
         pre, core, post = m.groups()
+        if MIXED.search(core):                      # don't turn '"My' read as 'wMy' into another word
+            words.append((text, None))
+            continue
         options = {core.lower()} | set(spell.candidates(core.lower()))
         options = sorted(options)
         full = [pre + match_case(o, core) + post for o in options]

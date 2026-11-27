@@ -33,6 +33,9 @@ public final class WordCorrector {
     /** punctuation | the word itself (letters, optional apostrophe part) | punctuation */
     private static final Pattern WORD = Pattern.compile("^([^A-Za-z]*)([A-Za-z]+(?:'[A-Za-z]+)?)([^A-Za-z]*)$");
 
+    /** "wMy": a capital right after a small letter is usually a misread quote or mark, not a word to fix. */
+    private static final Pattern MIXED = Pattern.compile("[a-z][A-Z]");
+
     private final String charset;
     private final int blank;
     private final Settings settings;
@@ -89,6 +92,9 @@ public final class WordCorrector {
             return token.text();                        // numbers, lone punctuation: leave as read
         }
         String pre = m.group(1), core = m.group(2), post = m.group(3);
+        if (MIXED.matcher(core).find()) {
+            return token.text();
+        }
         if (settings.keepKnown() && lexicon.containsKey(core.toLowerCase())) {
             return token.text();
         }

@@ -92,6 +92,14 @@ class WordCorrectorTest {
         assertEquals("Thinx", corrector.correct(lp, lp.length).text());
     }
 
+    @Test
+    void aWordWithACapitalAfterASmallLetterIsLeftAlone() {
+        // '"My' misread as "wMy" must not become "my"/"try": the w is really a quote mark
+        WordCorrector corrector = corrector(Map.of("my", 500, "try", 100), 2);
+        float[][] lp = columns("w:0.5,\":0.45", "M", "y");
+        assertEquals("wMy", corrector.correct(lp, lp.length).text());
+    }
+
     // ------------------------------------------------------------------ helpers
 
     private static WordCorrector corrector(Map<String, Integer> lexicon, int maxDistance) {

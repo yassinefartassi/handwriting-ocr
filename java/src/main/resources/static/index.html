@@ -74,8 +74,9 @@
   .result h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 8px; }
   .text { font-size: 28px; line-height: 1.35; word-break: break-word; min-height: 1.35em; }
   .placeholder { color: #b8b2a3; }
-  .raw { font: 20px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .raw { font: 20px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; }
   .raw span { border-radius: 3px; position: relative; }
+  .raw .word { white-space: nowrap; }
   .raw .mid { background: #fef3c7; }
   .raw .low { background: #fed7aa; color: var(--warn); font-weight: 700; }
   .raw span:hover::after {
@@ -306,15 +307,27 @@ async function recognize(blob, previewUrl) {
 function show(result, previewUrl) {
   $("text").textContent = result.text || "(nothing read)";
 
+  // letters are grouped per word (never split across lines); real spaces between words can wrap
   const raw = $("raw");
   raw.innerHTML = "";
+  let word = null;
   for (const c of result.characters) {
     const span = document.createElement("span");
-    span.textContent = c.value === " " ? " " : c.value;
+    span.textContent = c.value;
     span.dataset.tip = `${c.value === " " ? "space" : c.value} · ${Math.round(c.confidence * 100)}%`;
     if (c.confidence < 0.6) span.className = "low";
     else if (c.confidence < 0.85) span.className = "mid";
-    raw.appendChild(span);
+    if (c.value === " ") {
+      raw.appendChild(span);
+      word = null;
+    } else {
+      if (!word) {
+        word = document.createElement("span");
+        word.className = "word";
+        raw.appendChild(word);
+      }
+      word.appendChild(span);
+    }
   }
 
   const changes = $("changes");

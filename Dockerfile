@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1
 # Handwriting OCR: Spring Boot + ONNX Runtime, with the trained model baked in.
 #   docker build -t handwriting-ocr .
 #   docker run -p 8080:8080 handwriting-ocr        ->  http://localhost:8080
@@ -6,10 +7,10 @@
 FROM maven:3.9-eclipse-temurin-21 AS build
 WORKDIR /build
 COPY java/pom.xml .
-RUN mvn -B -q dependency:go-offline          # cached layer: only re-downloads when pom.xml changes
 COPY java/src ./src
-# tests run in CI (they need samples/ and the whole repo); the image only needs the app
-RUN mvn -B -q package -DskipTests
+# Tests run in CI (they need samples/ and the whole repo); the image only needs the app.
+# The cache mount keeps downloaded libraries between builds, so rebuilds don't download them again.
+RUN --mount=type=cache,target=/root/.m2 mvn -B --no-transfer-progress package -DskipTests
 
 # ---- 2. run it -----------------------------------------------------------------------------------
 FROM eclipse-temurin:21-jre

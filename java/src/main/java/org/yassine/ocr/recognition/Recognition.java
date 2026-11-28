@@ -14,7 +14,7 @@ public record Recognition(
         String rawText,
         double confidence,
         List<Character> characters,
-        List<WordCorrector.Change> changes,
+        List<TextCorrector.Change> changes,
         long preprocessMs,
         long inferenceMs,
         long correctionMs

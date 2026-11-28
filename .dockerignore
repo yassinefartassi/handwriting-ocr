@@ -1,0 +1,8 @@
+# Send Docker only what the image needs (keeps the build fast and the 25 MB crnn.pt out)
+*
+!java/pom.xml
+!java/src
+java/src/test
+!model/crnn.onnx
+!model/model_info.json
+!model/lexicon.txt

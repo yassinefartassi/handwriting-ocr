@@ -1,0 +1,8 @@
+# docker compose up --build   ->  http://localhost:8080
+services:
+  ocr:
+    build: .
+    image: handwriting-ocr
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

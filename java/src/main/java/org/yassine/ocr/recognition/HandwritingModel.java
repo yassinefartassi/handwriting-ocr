@@ -34,7 +34,7 @@ public class HandwritingModel implements AutoCloseable {
     private final ModelInfo info;
     private final LinePreprocessor preprocessor;
     private final CtcDecoder decoder;
-    private final WordCorrector corrector;       // null = no dictionary correction
+    private final TextCorrector corrector;       // null = no correction
     private final LineSegmenter segmenter = new LineSegmenter();
 
     public HandwritingModel(@Value("${ocr.model-dir}") String modelDir) throws OrtException, IOException {
@@ -45,12 +45,13 @@ public class HandwritingModel implements AutoCloseable {
         this.preprocessor = new LinePreprocessor(info.height(), info.maxWidth(), info.downsample(), info.padTo());
         this.decoder = new CtcDecoder(info.charset(), info.blank());
         Path lexicon = dir.resolve("lexicon.txt");
-        this.corrector = info.correction() != null && Files.exists(lexicon)
+        WordCorrector dictionary = info.correction() != null && Files.exists(lexicon)
                 ? new WordCorrector(info.charset(), info.blank(), info.correction(), WordCorrector.loadLexicon(lexicon))
                 : null;
+        this.corrector = dictionary;
         log.info("Loaded handwriting model: {} characters, input height {}, dictionary {} in {} ms",
                 info.charset().length(), info.height(),
-                corrector == null ? "off" : corrector.size() + " words", (System.nanoTime() - start) / 1_000_000);
+                dictionary == null ? "off" : dictionary.size() + " words", (System.nanoTime() - start) / 1_000_000);
     }
 
     public Recognition readLine(BufferedImage image) throws OrtException {
@@ -77,8 +78,8 @@ public class HandwritingModel implements AutoCloseable {
         }
         double confidence = decoded.confidences().stream().mapToDouble(Double::doubleValue).average().orElse(0);
 
-        WordCorrector.Result corrected = corrector == null
-                ? new WordCorrector.Result(decoded.text(), List.of())
+        TextCorrector.Result corrected = corrector == null
+                ? new TextCorrector.Result(decoded.text(), List.of())
                 : corrector.correct(logProbs, input.outputSteps());
         long t3 = System.nanoTime();
         return new Recognition(corrected.text(), decoded.text(), confidence, characters, corrected.changes(),

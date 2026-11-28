@@ -9,3 +9,6 @@ java/target/
 
 # Mac
 .DS_Store
+
+# Raw screen recordings (the montage is docs/demo.gif)
+docs/*.mov

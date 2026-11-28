@@ -22,13 +22,9 @@ import java.util.regex.Pattern;
  *   3. score += bonus + prior * ln(count) if it is a dictionary word
  *   4. keep the best one; the original reading is always a candidate, so unknown names can still win
  */
-public final class WordCorrector {
+public final class WordCorrector implements TextCorrector {
 
     public record Settings(int maxDistance, double bonus, double prior, boolean keepKnown) {}
-
-    public record Change(String read, String corrected) {}
-
-    public record Result(String text, List<Change> changes) {}
 
     /** punctuation | the word itself (letters, optional apostrophe part) | punctuation */
     private static final Pattern WORD = Pattern.compile("^([^A-Za-z]*)([A-Za-z]+(?:'[A-Za-z]+)?)([^A-Za-z]*)$");
@@ -100,6 +96,7 @@ public final class WordCorrector {
     }
 
     /** logProbs[t][k] for the first `steps` real columns. */
+    @Override
     public Result correct(float[][] logProbs, int steps) {
         StringBuilder text = new StringBuilder();
         List<Change> changes = new ArrayList<>();

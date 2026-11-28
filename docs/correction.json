@@ -1,1176 +1,2955 @@
 {
-  "lexicon_words": 6694,
   "grid": [
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.04941293910728716,
+      "cer": 0.049246565574939394,
       "wer": 0.18483146067415732
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.0,
       "keep_known": true,
-      "cer": 0.049436706754765414,
+      "cer": 0.049270333222417646,
       "wer": 0.1849438202247191
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.04739268907163569,
-      "wer": 0.1748314606741573
+      "cer": 0.04717878024433141,
+      "wer": 0.1746067415730337
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.25,
       "keep_known": true,
-      "cer": 0.04746399201407045,
-      "wer": 0.1755056179775281
+      "cer": 0.04725008318676618,
+      "wer": 0.1752808988764045
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.5,
       "keep_known": false,
-      "cer": 0.046156771402766555,
-      "wer": 0.16887640449438202
+      "cer": 0.04582402433807102,
+      "wer": 0.16842696629213483
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 0.5,
       "keep_known": true,
-      "cer": 0.046061700812853545,
-      "wer": 0.1691011235955056
+      "cer": 0.04575272139563626,
+      "wer": 0.16865168539325842
     },
     {
-      "max_distance": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
       "bonus": 0,
       "prior": 1.0,
       "keep_known": false,
-      "cer": 0.045348671388505964,
-      "wer": 0.1644943820224719
-    },
-    {
-      "max_distance": 1,
-      "bonus": 0,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.044897086086419166,
+      "cer": 0.044802015496506156,
       "wer": 0.16325842696629214
     },
     {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04618053905024481,
-      "wer": 0.17
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04620430669772306,
-      "wer": 0.1701123595505618
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.044968389028853924,
-      "wer": 0.16370786516853933
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04503969197128868,
-      "wer": 0.1643820224719101
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04465940961163664,
-      "wer": 0.16157303370786516
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04456433902172363,
-      "wer": 0.16179775280898875
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04444550078433237,
-      "wer": 0.15943820224719102
-    },
-    {
-      "max_distance": 1,
-      "bonus": 1,
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 0,
       "prior": 1.0,
       "keep_known": true,
-      "cer": 0.043993915482245564,
-      "wer": 0.15820224719101122
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04456433902172363,
+      "cer": 0.044326662546941106,
       "wer": 0.16202247191011235
     },
     {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.044588106669201884,
-      "wer": 0.16213483146067414
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04366116841755003,
-      "wer": 0.15741573033707865
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04373247135998479,
-      "wer": 0.15808988764044943
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04349479488520226,
-      "wer": 0.15617977528089888
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04339972429528925,
-      "wer": 0.15640449438202247
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.0438275419498978,
-      "wer": 0.1556179775280899
-    },
-    {
-      "max_distance": 1,
-      "bonus": 2,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.043375956647811,
-      "wer": 0.1543820224719101
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04344725959024576,
-      "wer": 0.15606741573033708
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04347102723772401,
-      "wer": 0.15617977528089888
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04297190664068071,
-      "wer": 0.15359550561797752
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.043043209583115465,
-      "wer": 0.1542696629213483
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04306697723059372,
-      "wer": 0.15303370786516854
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04297190664068071,
-      "wer": 0.15325842696629213
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04344725959024576,
-      "wer": 0.15292134831460674
-    },
-    {
-      "max_distance": 1,
-      "bonus": 3,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04299567428815896,
-      "wer": 0.15168539325842698
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04280553310833294,
-      "wer": 0.15280898876404495
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04282930075581119,
-      "wer": 0.15292134831460674
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.042544088986072155,
-      "wer": 0.15089887640449437
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04261539192850692,
-      "wer": 0.15157303370786518
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04259162428102867,
-      "wer": 0.1501123595505618
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04249655369111565,
-      "wer": 0.15033707865168539
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.043423491942767505,
-      "wer": 0.15179775280898877
-    },
-    {
-      "max_distance": 1,
-      "bonus": 4,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04297190664068071,
-      "wer": 0.15056179775280898
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.0424727860436374,
-      "wer": 0.15089887640449437
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04249655369111565,
-      "wer": 0.15101123595505617
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04223510956885487,
-      "wer": 0.14853932584269663
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04230641251128963,
-      "wer": 0.14921348314606742
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04256785663355041,
-      "wer": 0.14887640449438203
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.0424727860436374,
-      "wer": 0.14910112359550562
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04373247135998479,
-      "wer": 0.15224719101123596
-    },
-    {
-      "max_distance": 1,
-      "bonus": 5,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04328088605789799,
-      "wer": 0.15101123595505617
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04237771545372439,
-      "wer": 0.1497752808988764
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04240148310120264,
-      "wer": 0.1498876404494382
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04240148310120264,
-      "wer": 0.14842696629213484
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.0424727860436374,
-      "wer": 0.14910112359550562
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.042948138993202455,
-      "wer": 0.1497752808988764
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.042853068403289445,
-      "wer": 0.15
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.044326662546941106,
-      "wer": 0.1540449438202247
-    },
-    {
-      "max_distance": 1,
-      "bonus": 6,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.0438750772448543,
-      "wer": 0.15280898876404495
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04385130959737605,
-      "wer": 0.15348314606741573
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.0438750772448543,
-      "wer": 0.15359550561797752
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04404145077720207,
-      "wer": 0.15359550561797752
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04411275371963683,
-      "wer": 0.1542696629213483
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.044873318438940914,
-      "wer": 0.1556179775280899
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.044778247849027904,
-      "wer": 0.1558426966292135
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04629937728763607,
-      "wer": 0.16
-    },
-    {
-      "max_distance": 1,
-      "bonus": 8,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04584779198554927,
-      "wer": 0.15876404494382024
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04627560964015782,
-      "wer": 0.16168539325842696
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04629937728763607,
-      "wer": 0.16179775280898875
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.046727194942244615,
-      "wer": 0.16224719101123594
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04679849788467937,
-      "wer": 0.16292134831460675
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.047202547891809665,
-      "wer": 0.16382022471910113
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.047107477301896655,
-      "wer": 0.16404494382022472
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.048081950848505015,
-      "wer": 0.16707865168539326
-    },
-    {
-      "max_distance": 1,
-      "bonus": 10,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04763036554641822,
-      "wer": 0.16584269662921347
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.049436706754765414,
-      "wer": 0.18471910112359552
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.049460474402243666,
-      "wer": 0.18483146067415732
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.04736892142415744,
-      "wer": 0.17449438202247192
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.0474402243665922,
-      "wer": 0.1751685393258427
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04601416551789704,
-      "wer": 0.16831460674157303
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04594286257546228,
-      "wer": 0.16853932584269662
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.044992156676332176,
-      "wer": 0.16314606741573034
-    },
-    {
-      "max_distance": 2,
-      "bonus": 0,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.044516803726767126,
-      "wer": 0.16191011235955055
-    },
-    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.04610923610781005,
-      "wer": 0.1697752808988764
-    },
-    {
-      "max_distance": 2,
-      "bonus": 1,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.0461330037552883,
+      "cer": 0.04591909492798403,
       "wer": 0.16988764044943822
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04594286257546228,
+      "wer": 0.17
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.0447307125540714,
-      "wer": 0.16303370786516855
+      "cer": 0.04454057137424538,
+      "wer": 0.16314606741573034
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 0.25,
       "keep_known": true,
-      "cer": 0.044802015496506156,
-      "wer": 0.16370786516853933
+      "cer": 0.044611874316680136,
+      "wer": 0.16382022471910113
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 0.5,
       "keep_known": false,
-      "cer": 0.044207824309549844,
-      "wer": 0.1604494382022472
+      "cer": 0.04401768312972382,
+      "wer": 0.160561797752809
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 0.5,
       "keep_known": true,
-      "cer": 0.044136521367115086,
-      "wer": 0.16067415730337078
+      "cer": 0.04394638018728906,
+      "wer": 0.16078651685393258
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 1.0,
       "keep_known": false,
-      "cer": 0.04375623900746304,
-      "wer": 0.15730337078651685
+      "cer": 0.04356609782763702,
+      "wer": 0.15741573033707865
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 1,
       "prior": 1.0,
       "keep_known": true,
-      "cer": 0.04328088605789799,
-      "wer": 0.15606741573033708
+      "cer": 0.04309074487807197,
+      "wer": 0.15617977528089888
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 2,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.04425535960450635,
-      "wer": 0.16123595505617977
-    },
-    {
-      "max_distance": 2,
-      "bonus": 2,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.0442791272519846,
+      "cer": 0.04406521842468032,
       "wer": 0.16134831460674157
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.044088986072158574,
+      "wer": 0.16146067415730336
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 2,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.04297190664068071,
-      "wer": 0.1557303370786517
+      "cer": 0.04278176546085469,
+      "wer": 0.1558426966292135
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 2,
       "prior": 0.25,
       "keep_known": true,
-      "cer": 0.043043209583115465,
-      "wer": 0.15640449438202247
+      "cer": 0.042853068403289445,
+      "wer": 0.15651685393258427
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 2,
       "prior": 0.5,
       "keep_known": false,
-      "cer": 0.04263915957598517,
-      "wer": 0.15393258426966291
-    },
-    {
-      "max_distance": 2,
-      "bonus": 2,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.04256785663355041,
-      "wer": 0.1541573033707865
-    },
-    {
-      "max_distance": 2,
-      "bonus": 2,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04268669487094168,
-      "wer": 0.15247191011235955
-    },
-    {
-      "max_distance": 2,
-      "bonus": 2,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04221134192137662,
-      "wer": 0.1512359550561798
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.04249655369111565,
-      "wer": 0.15393258426966291
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.0425203213385939,
+      "cer": 0.042449018396159145,
       "wer": 0.1540449438202247
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04237771545372439,
+      "wer": 0.1542696629213483
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.04249655369111565,
+      "wer": 0.15258426966292135
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.0420212007415506,
+      "wer": 0.15134831460674159
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.04230641251128963,
+      "wer": 0.1540449438202247
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04233018015876788,
+      "wer": 0.1541573033707865
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 3,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.04173598897181157,
-      "wer": 0.15044943820224718
+      "cer": 0.04154584779198555,
+      "wer": 0.15056179775280898
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 3,
       "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.04180729191424633,
-      "wer": 0.151123595505618
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04175975661928982,
-      "wer": 0.1497752808988764
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.041688453676855065,
-      "wer": 0.15
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04209250368398536,
-      "wer": 0.14887640449438203
-    },
-    {
-      "max_distance": 2,
-      "bonus": 3,
-      "prior": 1.0,
       "keep_known": true,
       "cer": 0.04161715073442031,
-      "wer": 0.14764044943820226
+      "wer": 0.1512359550561798
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 4,
-      "prior": 0.0,
+      "bonus": 3,
+      "prior": 0.5,
       "keep_known": false,
-      "cer": 0.04145077720207254,
-      "wer": 0.1496629213483146
+      "cer": 0.0415696154394638,
+      "wer": 0.1498876404494382
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 4,
-      "prior": 0.0,
+      "bonus": 3,
+      "prior": 0.5,
       "keep_known": true,
-      "cer": 0.04147454484955079,
-      "wer": 0.1497752808988764
+      "cer": 0.041498312497029045,
+      "wer": 0.1501123595505618
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 4,
-      "prior": 0.25,
+      "bonus": 3,
+      "prior": 1.0,
       "keep_known": false,
-      "cer": 0.041022959547463995,
-      "wer": 0.14707865168539325
+      "cer": 0.04190236250415934,
+      "wer": 0.14898876404494382
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 4,
-      "prior": 0.25,
+      "bonus": 3,
+      "prior": 1.0,
       "keep_known": true,
-      "cer": 0.04109426248989875,
+      "cer": 0.04142700955459429,
       "wer": 0.14775280898876406
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 4,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.0410704948424205,
-      "wer": 0.14595505617977528
-    },
-    {
-      "max_distance": 2,
-      "bonus": 4,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.040999191899985736,
-      "wer": 0.14617977528089887
-    },
-    {
-      "max_distance": 2,
-      "bonus": 4,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.04164091838189856,
-      "wer": 0.14662921348314606
-    },
-    {
-      "max_distance": 2,
-      "bonus": 4,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04116556543233351,
-      "wer": 0.1453932584269663
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.04092788895755098,
+      "cer": 0.04126063602224652,
+      "wer": 0.1497752808988764
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04128440366972477,
+      "wer": 0.1498876404494382
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.04083281836763797,
       "wer": 0.14719101123595504
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.040904121310072726,
+      "wer": 0.14786516853932585
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.040880353662594474,
+      "wer": 0.14606741573033707
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.040809050720159716,
+      "wer": 0.14629213483146067
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.04145077720207254,
+      "wer": 0.14674157303370786
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.040975424252507484,
+      "wer": 0.1455056179775281
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 5,
       "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04095165660502923,
+      "keep_known": false,
+      "cer": 0.04073774777772496,
       "wer": 0.14730337078651684
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 5,
-      "prior": 0.25,
-      "keep_known": false,
-      "cer": 0.040428768360507676,
-      "wer": 0.14393258426966293
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.040500071302942434,
-      "wer": 0.14460674157303371
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.04047630365546418,
-      "wer": 0.14359550561797751
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
-      "prior": 0.5,
-      "keep_known": true,
-      "cer": 0.040405000713029424,
-      "wer": 0.14382022471910114
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
-      "prior": 1.0,
-      "keep_known": false,
-      "cer": 0.041878594856681085,
-      "wer": 0.14696629213483145
-    },
-    {
-      "max_distance": 2,
-      "bonus": 5,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.041403241907116035,
-      "wer": 0.14573033707865168
-    },
-    {
-      "max_distance": 2,
-      "bonus": 6,
-      "prior": 0.0,
-      "keep_known": false,
-      "cer": 0.040523838950420686,
-      "wer": 0.1451685393258427
-    },
-    {
-      "max_distance": 2,
-      "bonus": 6,
       "prior": 0.0,
       "keep_known": true,
-      "cer": 0.04054760659789894,
-      "wer": 0.1452808988764045
+      "cer": 0.04076151542520321,
+      "wer": 0.14741573033707867
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 6,
+      "bonus": 5,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.04009602129581214,
-      "wer": 0.14269662921348314
-    },
-    {
-      "max_distance": 2,
-      "bonus": 6,
-      "prior": 0.25,
-      "keep_known": true,
-      "cer": 0.0401673242382469,
-      "wer": 0.14337078651685392
-    },
-    {
-      "max_distance": 2,
-      "bonus": 6,
-      "prior": 0.5,
-      "keep_known": false,
-      "cer": 0.040713980130246706,
+      "cer": 0.040238627180681656,
       "wer": 0.14404494382022473
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 6,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.040309930123116414,
+      "wer": 0.1447191011235955
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.04028616247563816,
+      "wer": 0.14370786516853934
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 5,
       "prior": 0.5,
       "keep_known": true,
-      "cer": 0.04064267718781195,
-      "wer": 0.14426966292134832
+      "cer": 0.040214859533203404,
+      "wer": 0.14393258426966293
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
-      "bonus": 6,
+      "bonus": 5,
       "prior": 1.0,
       "keep_known": false,
-      "cer": 0.0424727860436374,
-      "wer": 0.14831460674157304
-    },
-    {
-      "max_distance": 2,
-      "bonus": 6,
-      "prior": 1.0,
-      "keep_known": true,
-      "cer": 0.04199743309407235,
+      "cer": 0.041688453676855065,
       "wer": 0.14707865168539325
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.041213100727290015,
+      "wer": 0.14584269662921348
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.040333697770594666,
+      "wer": 0.1452808988764045
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04035746541807292,
+      "wer": 0.1453932584269663
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03990588011598612,
+      "wer": 0.14280898876404494
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03997718305842088,
+      "wer": 0.14348314606741572
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.040523838950420686,
+      "wer": 0.14415730337078653
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04045253600798593,
+      "wer": 0.14438202247191012
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.04228264486381138,
+      "wer": 0.14842696629213484
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.04180729191424633,
+      "wer": 0.14719101123595504
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.041498312497029045,
-      "wer": 0.14764044943820226
-    },
-    {
-      "max_distance": 2,
-      "bonus": 8,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.0415220801445073,
+      "cer": 0.041308171317203025,
       "wer": 0.14775280898876406
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04133193896468128,
+      "wer": 0.14786516853932585
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.04147454484955079,
-      "wer": 0.14685393258426965
+      "cer": 0.04128440366972477,
+      "wer": 0.14696629213483145
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 0.25,
       "keep_known": true,
-      "cer": 0.04154584779198555,
-      "wer": 0.14752808988764046
+      "cer": 0.04135570661215953,
+      "wer": 0.14764044943820226
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 0.5,
       "keep_known": false,
-      "cer": 0.04242525074868089,
-      "wer": 0.14910112359550562
+      "cer": 0.04223510956885487,
+      "wer": 0.14921348314606742
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 0.5,
       "keep_known": true,
-      "cer": 0.042353947806246135,
-      "wer": 0.1493258426966292
+      "cer": 0.042163806626420115,
+      "wer": 0.149438202247191
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 1.0,
       "keep_known": false,
-      "cer": 0.044588106669201884,
-      "wer": 0.15337078651685393
+      "cer": 0.044421733136854116,
+      "wer": 0.15348314606741573
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 8,
       "prior": 1.0,
       "keep_known": true,
-      "cer": 0.04411275371963683,
-      "wer": 0.15213483146067416
+      "cer": 0.04394638018728906,
+      "wer": 0.15224719101123596
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 0.0,
       "keep_known": false,
-      "cer": 0.04404145077720207,
-      "wer": 0.1553932584269663
-    },
-    {
-      "max_distance": 2,
-      "bonus": 10,
-      "prior": 0.0,
-      "keep_known": true,
-      "cer": 0.04406521842468032,
+      "cer": 0.04385130959737605,
       "wer": 0.1555056179775281
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.0438750772448543,
+      "wer": 0.1556179775280899
+    },
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 0.25,
       "keep_known": false,
-      "cer": 0.044516803726767126,
-      "wer": 0.1553932584269663
+      "cer": 0.044326662546941106,
+      "wer": 0.1555056179775281
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 0.25,
       "keep_known": true,
-      "cer": 0.044588106669201884,
-      "wer": 0.15606741573033708
+      "cer": 0.044397965489375864,
+      "wer": 0.15617977528089888
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 0.5,
       "keep_known": false,
-      "cer": 0.045063459618766934,
-      "wer": 0.15707865168539326
+      "cer": 0.044873318438940914,
+      "wer": 0.15719101123595505
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 0.5,
       "keep_known": true,
-      "cer": 0.044992156676332176,
-      "wer": 0.15730337078651685
+      "cer": 0.044802015496506156,
+      "wer": 0.15741573033707865
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 1.0,
       "keep_known": false,
-      "cer": 0.04675096258972287,
-      "wer": 0.1604494382022472
+      "cer": 0.0465845890573751,
+      "wer": 0.160561797752809
     },
     {
+      "english_words": 0,
+      "lexicon_words": 6694,
       "max_distance": 2,
       "bonus": 10,
       "prior": 1.0,
       "keep_known": true,
-      "cer": 0.04627560964015782,
-      "wer": 0.15921348314606742
+      "cer": 0.04610923610781005,
+      "wer": 0.15932584269662922
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.04919903027998289,
+      "wer": 0.1846067415730337
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04931786851737415,
+      "wer": 0.1850561797752809
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.044897086086419166,
+      "wer": 0.1647191011235955
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.045538812568331984,
+      "wer": 0.16808988764044944
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.04209250368398536,
+      "wer": 0.15337078651685393
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.0428768360507677,
+      "wer": 0.15764044943820224
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.0392641536340733,
+      "wer": 0.1404494382022472
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03962066834624709,
+      "wer": 0.14393258426966293
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.045562580215810236,
+      "wer": 0.16853932584269662
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.045681418453201506,
+      "wer": 0.1689887640449438
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.042258877216333125,
+      "wer": 0.1540449438202247
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.04290060369824595,
+      "wer": 0.15741573033707865
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.04000095070589913,
+      "wer": 0.1448314606741573
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.040785283072681464,
+      "wer": 0.14910112359550562
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.038099538907638925,
+      "wer": 0.13539325842696628
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03845605361981271,
+      "wer": 0.13887640449438202
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.04297190664068071,
+      "wer": 0.15764044943820224
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04309074487807197,
+      "wer": 0.15808988764044943
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.04007225364833389,
+      "wer": 0.1455056179775281
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.040713980130246706,
+      "wer": 0.14887640449438203
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.038669962447116984,
+      "wer": 0.1391011235955056
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03945429481389932,
+      "wer": 0.14337078651685392
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03726767124590008,
+      "wer": 0.13202247191011235
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03762418595807387,
+      "wer": 0.13550561797752808
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.041213100727290015,
+      "wer": 0.1502247191011236
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04133193896468128,
+      "wer": 0.15067415730337078
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03878880068450825,
+      "wer": 0.1402247191011236
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.039430527166421064,
+      "wer": 0.14359550561797751
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03736274183581309,
+      "wer": 0.13404494382022472
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03814707420259543,
+      "wer": 0.13831460674157303
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03707753006607406,
+      "wer": 0.13089887640449438
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03743404477824785,
+      "wer": 0.1343820224719101
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0397157389361601,
+      "wer": 0.1447191011235955
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.039834577173551364,
+      "wer": 0.1451685393258427
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.037885630080334645,
+      "wer": 0.13595505617977527
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03852735656224747,
+      "wer": 0.1393258426966292
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03672101535390027,
+      "wer": 0.13123595505617977
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.037505347720682605,
+      "wer": 0.13550561797752808
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03681608594381328,
+      "wer": 0.1296629213483146
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03717260065598707,
+      "wer": 0.13314606741573035
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.039050244806769024,
+      "wer": 0.14146067415730337
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03916908304416029,
+      "wer": 0.14191011235955056
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03707753006607406,
+      "wer": 0.13303370786516855
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03771925654798688,
+      "wer": 0.13640449438202248
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03600798592955269,
+      "wer": 0.12898876404494383
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03679231829633503,
+      "wer": 0.13325842696629214
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03653087417407425,
+      "wer": 0.12808988764044943
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03688738888624804,
+      "wer": 0.13157303370786516
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03807577126016067,
+      "wer": 0.13786516853932584
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.038194609497551935,
+      "wer": 0.13831460674157303
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.036507106526596,
+      "wer": 0.13123595505617977
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03714883300850882,
+      "wer": 0.1346067415730337
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.036055521224509196,
+      "wer": 0.1286516853932584
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.036839853591291535,
+      "wer": 0.13292134831460675
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03657840946903076,
+      "wer": 0.12786516853932584
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.036934924181204545,
+      "wer": 0.13134831460674157
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.037695488900508625,
+      "wer": 0.13539325842696628
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03781432713789989,
+      "wer": 0.13584269662921347
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.036459571231639495,
+      "wer": 0.12932584269662922
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03710129771355231,
+      "wer": 0.13269662921348316
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03626943005181347,
+      "wer": 0.12853932584269662
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03705376241859581,
+      "wer": 0.13280898876404496
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03757665066311736,
+      "wer": 0.1303370786516854
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03793316537529116,
+      "wer": 0.13382022471910113
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03840851832485621,
+      "wer": 0.13640449438202248
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03852735656224747,
+      "wer": 0.13685393258426967
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03743404477824785,
+      "wer": 0.13202247191011235
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03807577126016067,
+      "wer": 0.13539325842696628
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03724390359842183,
+      "wer": 0.13067415730337079
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03802823596520417,
+      "wer": 0.1349438202247191
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03845605361981271,
+      "wer": 0.13224719101123594
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.0388125683319865,
+      "wer": 0.13573033707865167
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.049175262632504636,
+      "wer": 0.1844943820224719
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04931786851737415,
+      "wer": 0.1850561797752809
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.044873318438940914,
+      "wer": 0.1646067415730337
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.04594286257546228,
+      "wer": 0.1702247191011236
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.042068736036507105,
+      "wer": 0.15325842696629213
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04344725959024576,
+      "wer": 0.160561797752809
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03916908304416029,
+      "wer": 0.1401123595505618
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.040024718353377384,
+      "wer": 0.14685393258426965
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.04551504492085373,
+      "wer": 0.16887640449438202
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.045657650805723246,
+      "wer": 0.169438202247191
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.041973665446594095,
+      "wer": 0.15292134831460674
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.043043209583115465,
+      "wer": 0.15853932584269662
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.039668203641203596,
+      "wer": 0.14348314606741572
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04104672719494225,
+      "wer": 0.15078651685393257
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03771925654798688,
+      "wer": 0.13382022471910113
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.038574891857203975,
+      "wer": 0.140561797752809
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.042757997813376435,
+      "wer": 0.15685393258426966
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04290060369824595,
+      "wer": 0.15741573033707865
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03959690069876884,
+      "wer": 0.14337078651685392
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.0406664448352902,
+      "wer": 0.14898876404494382
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03805200361268242,
+      "wer": 0.13640449438202248
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.039430527166421064,
+      "wer": 0.14370786516853934
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.036554641821552505,
+      "wer": 0.12887640449438204
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.037410277130769595,
+      "wer": 0.13561797752808988
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0410704948424205,
+      "wer": 0.1497752808988764
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.041213100727290015,
+      "wer": 0.15033707865168539
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03805200361268242,
+      "wer": 0.13730337078651686
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03912154774920378,
+      "wer": 0.14292134831460673
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03672101535390027,
+      "wer": 0.13146067415730336
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.038099538907638925,
+      "wer": 0.13876404494382022
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.035936682987117934,
+      "wer": 0.12662921348314607
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03679231829633503,
+      "wer": 0.13337078651685394
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0393116889290298,
+      "wer": 0.14359550561797751
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03945429481389932,
+      "wer": 0.14415730337078653
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.037029994771117555,
+      "wer": 0.13325842696629214
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.038099538907638925,
+      "wer": 0.13887640449438202
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03588914769216143,
+      "wer": 0.12842696629213482
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03726767124590008,
+      "wer": 0.13573033707865167
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03534249180016162,
+      "wer": 0.12426966292134832
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03619812710937871,
+      "wer": 0.13101123595505618
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.038384750677377955,
+      "wer": 0.14
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03852735656224747,
+      "wer": 0.140561797752809
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.036340732994248226,
+      "wer": 0.13067415730337079
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.037410277130769595,
+      "wer": 0.1362921348314607
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.034890906498074824,
+      "wer": 0.1252808988764045
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03626943005181347,
+      "wer": 0.13258426966292136
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03496220944050958,
+      "wer": 0.12247191011235956
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03581784474972667,
+      "wer": 0.12921348314606743
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0379093977278129,
+      "wer": 0.13775280898876405
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03805200361268242,
+      "wer": 0.13831460674157303
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03569900651233541,
+      "wer": 0.12831460674157302
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03676855064885678,
+      "wer": 0.13393258426966292
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03496220944050958,
+      "wer": 0.12438202247191012
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.036340732994248226,
+      "wer": 0.13168539325842696
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.0347483006132053,
+      "wer": 0.12123595505617978
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.0356039359224224,
+      "wer": 0.12797752808988763
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03710129771355231,
+      "wer": 0.13382022471910113
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03724390359842183,
+      "wer": 0.1343820224719101
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.035081047677900844,
+      "wer": 0.1248314606741573
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.036150591814422206,
+      "wer": 0.1304494382022472
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03446308884346627,
+      "wer": 0.12213483146067415
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.035841612397204924,
+      "wer": 0.12943820224719102
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.035176118267813854,
+      "wer": 0.12168539325842696
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.036031753577030944,
+      "wer": 0.12842696629213482
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03733897418833484,
+      "wer": 0.13348314606741574
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03748158007320435,
+      "wer": 0.13404494382022472
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03553263297998764,
+      "wer": 0.1257303370786517
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03660217711650901,
+      "wer": 0.13134831460674157
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.035176118267813854,
+      "wer": 0.12325842696629213
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.036554641821552505,
+      "wer": 0.130561797752809
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.035675238864857156,
+      "wer": 0.12269662921348315
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03653087417407425,
+      "wer": 0.12943820224719102
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.049175262632504636,
+      "wer": 0.1844943820224719
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04931786851737415,
+      "wer": 0.1850561797752809
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.04484955079146266,
+      "wer": 0.1646067415730337
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.046441983172505585,
+      "wer": 0.17280898876404494
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.04204496838902885,
+      "wer": 0.15325842696629213
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.044207824309549844,
+      "wer": 0.16415730337078652
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.039145315396682034,
+      "wer": 0.1401123595505618
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 0,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.04092788895755098,
+      "wer": 0.1512359550561798
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.045776489043114515,
+      "wer": 0.1703370786516854
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04591909492798403,
+      "wer": 0.1708988764044944
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.04209250368398536,
+      "wer": 0.15348314606741573
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.04368493606502828,
+      "wer": 0.16168539325842696
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.039573133051290586,
+      "wer": 0.14337078651685392
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04173598897181157,
+      "wer": 0.1542696629213483
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03764795360555212,
+      "wer": 0.13359550561797753
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 1,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.039430527166421064,
+      "wer": 0.1447191011235955
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.04320958311546323,
+      "wer": 0.15943820224719102
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04335218900033275,
+      "wer": 0.16
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.039834577173551364,
+      "wer": 0.14426966292134832
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.04142700955459429,
+      "wer": 0.15247191011235955
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03793316537529116,
+      "wer": 0.13617977528089886
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.04009602129581214,
+      "wer": 0.14707865168539325
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03636450064172648,
+      "wer": 0.12820224719101123
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 2,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03814707420259543,
+      "wer": 0.1393258426966292
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0415220801445073,
+      "wer": 0.15247191011235955
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.04166468602937681,
+      "wer": 0.15303370786516854
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.038194609497551935,
+      "wer": 0.13797752808988764
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03978704187859486,
+      "wer": 0.14617977528089887
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03667348005894377,
+      "wer": 0.13134831460674157
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03883633597946475,
+      "wer": 0.14224719101123595
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.035675238864857156,
+      "wer": 0.1258426966292135
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 3,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.0374578124257261,
+      "wer": 0.13696629213483147
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.0401673242382469,
+      "wer": 0.14707865168539325
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.040309930123116414,
+      "wer": 0.14764044943820226
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03729143889337833,
+      "wer": 0.13426966292134832
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03888387127442126,
+      "wer": 0.14247191011235955
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03579407710224842,
+      "wer": 0.12842696629213482
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03795693302276941,
+      "wer": 0.1393258426966292
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03503351238294434,
+      "wer": 0.12348314606741573
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 4,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03681608594381328,
+      "wer": 0.1346067415730337
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03916908304416029,
+      "wer": 0.14314606741573033
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.0393116889290298,
+      "wer": 0.14370786516853934
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.036507106526596,
+      "wer": 0.13134831460674157
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.038099538907638925,
+      "wer": 0.1395505617977528
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.0347007653182488,
+      "wer": 0.1249438202247191
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03686362123876979,
+      "wer": 0.13584269662921347
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03432048295859676,
+      "wer": 0.12101123595505618
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.0361030565194657,
+      "wer": 0.13213483146067415
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03874126538955174,
+      "wer": 0.14123595505617978
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03888387127442126,
+      "wer": 0.14179775280898876
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03591291533963968,
+      "wer": 0.12921348314606743
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.037505347720682605,
+      "wer": 0.13741573033707866
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03465323002329229,
+      "wer": 0.12393258426966292
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.03681608594381328,
+      "wer": 0.1348314606741573
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03403527118885773,
+      "wer": 0.1197752808988764
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03581784474972667,
+      "wer": 0.13089887640449438
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03802823596520417,
+      "wer": 0.13719101123595506
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03817084185007368,
+      "wer": 0.13775280898876405
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03503351238294434,
+      "wer": 0.1251685393258427
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03662594476398726,
+      "wer": 0.13337078651685394
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03386889765650996,
+      "wer": 0.12089887640449438
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.036031753577030944,
+      "wer": 0.13179775280898876
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.03413034177877074,
+      "wer": 0.11921348314606742
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03591291533963968,
+      "wer": 0.1303370786516854
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": false,
+      "cer": 0.03802823596520417,
+      "wer": 0.13595505617977527
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.0,
+      "keep_known": true,
+      "cer": 0.03817084185007368,
+      "wer": 0.13651685393258428
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.035176118267813854,
+      "wer": 0.1248314606741573
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.25,
+      "keep_known": true,
+      "cer": 0.03676855064885678,
+      "wer": 0.13303370786516855
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03417787707372724,
+      "wer": 0.12089887640449438
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 0.5,
+      "keep_known": true,
+      "cer": 0.036340732994248226,
+      "wer": 0.13179775280898876
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": false,
+      "cer": 0.034296715311118504,
+      "wer": 0.11921348314606742
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 10,
+      "prior": 1.0,
+      "keep_known": true,
+      "cer": 0.03607928887198745,
+      "wer": 0.1303370786516854
+    }
+  ],
+  "sizes": [
+    {
+      "english_words": 0,
+      "lexicon_words": 6694,
+      "max_distance": 2,
+      "bonus": 6,
+      "prior": 0.25,
+      "keep_known": false,
+      "cer": 0.03990588011598612,
+      "wer": 0.14280898876404494,
+      "val_oov_rate": 0.14834794335805798,
+      "seconds": 2.853553875000216
+    },
+    {
+      "english_words": 20000,
+      "lexicon_words": 21485,
+      "max_distance": 2,
+      "bonus": 5,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03600798592955269,
+      "wer": 0.12898876404494383,
+      "val_oov_rate": 0.05879973027646662,
+      "seconds": 7.9533729999675415
+    },
+    {
+      "english_words": 50000,
+      "lexicon_words": 50672,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03446308884346627,
+      "wer": 0.12213483146067415,
+      "val_oov_rate": 0.028860418071476737,
+      "seconds": 15.084029208985157
+    },
+    {
+      "english_words": 100000,
+      "lexicon_words": 100380,
+      "max_distance": 2,
+      "bonus": 8,
+      "prior": 0.5,
+      "keep_known": false,
+      "cer": 0.03386889765650996,
+      "wer": 0.12089887640449438,
+      "val_oov_rate": 0.017666891436277816,
+      "seconds": 27.235037457954604
     }
   ],
   "validation": {
     "greedy_cer": 0.049341636164852404,
     "greedy_wer": 0.18629213483146068,
+    "english_words": 100000,
+    "lexicon_words": 100380,
     "max_distance": 2,
-    "bonus": 6,
-    "prior": 0.25,
+    "bonus": 8,
+    "prior": 0.5,
     "keep_known": false,
-    "cer": 0.04009602129581214,
-    "wer": 0.14269662921348314
+    "cer": 0.03386889765650996,
+    "wer": 0.12089887640449438
   },
   "test": {
-    "subset_corrected_cer": 0.06287795492028588,
-    "subset_corrected_wer": 0.19624629568653276,
+    "subset_corrected_cer": 0.052776250687190766,
+    "subset_corrected_wer": 0.1656239710240369,
     "greedy_cer": 0.07140866934681368,
     "greedy_wer": 0.2397130847248467,
-    "corrected_cer": 0.05862357202563388,
-    "corrected_wer": 0.18140449654853263,
-    "oov_rate": 0.155372876737215
+    "corrected_cer": 0.051068741790391274,
+    "corrected_wer": 0.154795418610929,
+    "oov_rate": 0.013761467889908258
   }
 }

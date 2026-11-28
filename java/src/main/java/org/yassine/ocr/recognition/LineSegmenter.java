@@ -12,12 +12,13 @@ import java.util.List;
  *   2. flatten   : divide by an estimate of the paper brightness, so shadows and uneven light become white paper
  *   3. ink       : Otsu threshold -> ink pixels
  *   4. deskew    : try angles in -8..8 degrees; the right one makes the rows of ink sharpest (max sum of squares)
+ *   4b. ruling   : erase long thin straight strokes (notebook lines, margin), keeping where letters cross them
  *   5. pieces    : connected components of ink; drop specks, page borders and huge blobs
  *   6. lines     : horizontal profile of ink -> bands; bands about twice too tall are split at their weakest row
  *   7. crops     : each piece joins the band its centre is in; every line image keeps ONLY its own pieces
  *                  (neighbouring descenders/ascenders are painted white), like the tight IAM line images.
  *
- * Works for one column of roughly horizontal lines on plain paper.
+ * Works for one column of roughly horizontal lines, on plain or ruled paper.
  */
 public final class LineSegmenter {
 
@@ -59,6 +60,7 @@ public final class LineSegmenter {
             if (label > 0 && background[label]) flat[i] = WHITE;
         }
         int[] page = Math.abs(skew) < 0.1 ? flat : rotate(flat, w, h, skew);
+        removeRuling(page, w, h, threshold);                 // notebook lines and margin, now straight
 
         // 5. pieces
         Components comps = Math.abs(skew) < 0.1 ? before : Components.find(page, w, h, threshold);
@@ -269,6 +271,98 @@ public final class LineSegmenter {
             }
         }
         return out;
+    }
+
+    // ------------------------------------------------------------------ 4b. ruling
+
+    /**
+     * Erase printed ruling: horizontal strokes longer than w/12 and vertical ones longer than h/8, if thin.
+     * Ruling is often thin and light gray, so it is detected on a lighter threshold and gaps of a few pixels
+     * are bridged; where a dark (handwriting) stroke crosses it, the crossing is kept.
+     */
+    static void removeRuling(int[] page, int w, int h, int threshold) {
+        int light = Math.max(threshold, 225);
+        boolean[] faint = new boolean[w * h], ink = new boolean[w * h];
+        for (int i = 0; i < page.length; i++) {
+            faint[i] = page[i] <= light;
+            ink[i] = page[i] <= threshold;
+        }
+        int gap = Math.max(3, Math.max(w, h) / 400);
+        boolean[] horizontal = new boolean[w * h], vertical = new boolean[w * h];
+        markLongRuns(faint, w, h, Math.max(40, w / 12), gap, true, horizontal);
+        markLongRuns(faint, w, h, Math.max(40, h / 8), gap, false, vertical);
+        int maxThickness = Math.max(4, Math.max(w, h) / 250);
+        for (int i = 0; i < ink.length; i++) {
+            if (horizontal[i] || vertical[i]) ink[i] = false;     // ruling crossing ruling is not a letter crossing
+        }
+        boolean[] erase = new boolean[w * h];
+        for (int x = 0; x < w; x++) {                          // horizontal ruling, column by column
+            int y = 0;
+            while (y < h) {
+                if (!horizontal[y * w + x]) { y++; continue; }
+                int y0 = y;
+                while (y < h && horizontal[y * w + x]) y++;
+                int y1 = y - 1;
+                boolean crossed = (y0 > 1 && (ink[(y0 - 1) * w + x] || ink[(y0 - 2) * w + x]))
+                        || (y1 < h - 2 && (ink[(y1 + 1) * w + x] || ink[(y1 + 2) * w + x]));
+                if (y1 - y0 + 1 <= maxThickness && !crossed) {
+                    for (int yy = y0; yy <= y1; yy++) erase[yy * w + x] = true;
+                }
+            }
+        }
+        for (int y = 0; y < h; y++) {                          // vertical ruling (margin), row by row
+            int x = 0;
+            while (x < w) {
+                if (!vertical[y * w + x]) { x++; continue; }
+                int x0 = x;
+                while (x < w && vertical[y * w + x]) x++;
+                int x1 = x - 1;
+                boolean crossed = (x0 > 1 && (ink[y * w + x0 - 1] || ink[y * w + x0 - 2]))
+                        || (x1 < w - 2 && (ink[y * w + x1 + 1] || ink[y * w + x1 + 2]));
+                if (x1 - x0 + 1 <= maxThickness && !crossed) {
+                    for (int xx = x0; xx <= x1; xx++) erase[y * w + xx] = true;
+                }
+            }
+        }
+        for (int i = 0; i < page.length; i++) {
+            if (erase[i]) page[i] = WHITE;
+        }
+    }
+
+    /**
+     * Mark pixels of straight runs at least `length` long. Gaps up to `gap` pixels are bridged, and the run may
+     * drift up or down by a pixel (a ruled line is never perfectly straight): we follow it through a 3-pixel window.
+     */
+    private static void markLongRuns(boolean[] on, int w, int h, int length, int gap, boolean horizontal, boolean[] out) {
+        int lines = horizontal ? h : w, along = horizontal ? w : h;
+        for (int a = 0; a < lines; a++) {
+            int start = -1, last = -1;
+            for (int b = 0; b <= along; b++) {
+                boolean hit = false;
+                if (b < along) {
+                    for (int d = -1; d <= 1 && !hit; d++) {
+                        int aa = a + d;
+                        if (aa >= 0 && aa < lines) hit = horizontal ? on[aa * w + b] : on[b * w + aa];
+                    }
+                }
+                if (hit) {
+                    if (start < 0) start = b;
+                    last = b;
+                } else if (start >= 0 && (b - last > gap || b == along)) {
+                    if (last - start + 1 >= length) {
+                        for (int bb = start; bb <= last; bb++) {
+                            for (int d = -1; d <= 1; d++) {
+                                int aa = a + d;
+                                if (aa < 0 || aa >= lines) continue;
+                                int i = horizontal ? aa * w + bb : bb * w + aa;
+                                if (on[i]) out[i] = true;
+                            }
+                        }
+                    }
+                    start = -1;
+                }
+            }
+        }
     }
 
     // ------------------------------------------------------------------ 5. pieces of ink

@@ -21,7 +21,7 @@
     "read": "CHRIS CHARLES , 39 , who lives in Stoculon-on - Tees , is an accourlant .",
     "inputWidth": 1664,
     "outputSteps": 416,
-    "corrected": "CHRIS CHARLES , 39 , who lives in Stoculon-on - Tees , is an accourlant ."
+    "corrected": "CHRIS CHARLES , 39 , who lives in Stoculon-on - Tees , is an accountant ."
   },
   {
     "file": "line_3.png",
@@ -29,7 +29,7 @@
     "read": "Become a success with a dise and hey presto ! You 're a star.. Rolly sings with",
     "inputWidth": 1408,
     "outputSteps": 352,
-    "corrected": "Become a success with a disc and key presto ! You 're a star.. Rolly sing with"
+    "corrected": "Become a success with a disc and hey presto ! You 're a star.. Rolly sings with"
   },
   {
     "file": "line_4.png",
@@ -37,7 +37,7 @@
     "read": "Tolch , as he is unown in Tin Pan Alley , lines songs with a month in the title . He wrote",
     "inputWidth": 1664,
     "outputSteps": 416,
-    "corrected": "Tolch , as he is unown in Pin Pan Alley , lines song with a month in the title . He wrote"
+    "corrected": "Tolch , as he is known in Tin Pan Alley , lines songs with a month in the title . He wrote"
   },
   {
     "file": "line_5.png",

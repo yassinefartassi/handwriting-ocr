@@ -35,6 +35,11 @@ final class TestPages {
 
     /** Lines stacked with `gap` pixels between them, the whole page tilted by `degrees`, light fading to the right. */
     static BufferedImage page(List<String> files, int gap, double degrees) throws IOException {
+        return page(files, gap, degrees, false);
+    }
+
+    /** The same on notebook paper: gray ruling under every line (and on the empty rows), and a margin line. */
+    static BufferedImage page(List<String> files, int gap, double degrees, boolean ruled) throws IOException {
         List<BufferedImage> lines = new ArrayList<>();
         for (String f : files) lines.add(line(f));
         int w = lines.stream().mapToInt(BufferedImage::getWidth).max().orElse(0) + 450;
@@ -44,9 +49,21 @@ final class TestPages {
         Graphics2D g = flat.createGraphics();
         g.setColor(Color.WHITE);
         g.fillRect(0, 0, w, h);
+        if (ruled) {
+            g.setColor(new Color(120, 125, 145));
+            // thin, slightly broken, stopping short of the edges: like real ruling seen through a phone camera
+            g.setStroke(new java.awt.BasicStroke(2, java.awt.BasicStroke.CAP_BUTT, java.awt.BasicStroke.JOIN_MITER,
+                    10, new float[]{90, 3}, 0));
+            for (int ry = 260 + LINE_HEIGHT * 4 / 5 - 2 * (LINE_HEIGHT + gap); ry < h; ry += LINE_HEIGHT + gap) {
+                g.drawLine(40, ry, w - 40, ry);               // ruling runs under the writing, touching it
+            }
+            g.setColor(new Color(200, 120, 120));
+            g.drawLine(120, 40, 120, h - 40);                 // red margin
+        }
         int y = 260;
         for (BufferedImage line : lines) {
-            g.drawImage(line, 180, y, null);
+            BufferedImage ink = ruled ? transparentPaper(line) : line;
+            g.drawImage(ink, 180, y, null);
             y += LINE_HEIGHT + gap;
         }
         g.dispose();
@@ -69,5 +86,17 @@ final class TestPages {
             }
         }
         return photo;
+    }
+
+    /** White paper of a line image made transparent (ink darkens what is under it), so ruling shows through. */
+    private static BufferedImage transparentPaper(BufferedImage line) {
+        BufferedImage out = new BufferedImage(line.getWidth(), line.getHeight(), BufferedImage.TYPE_INT_ARGB);
+        for (int y = 0; y < line.getHeight(); y++) {
+            for (int x = 0; x < line.getWidth(); x++) {
+                int v = line.getRGB(x, y) & 0xFF;
+                out.setRGB(x, y, ((255 - v) << 24) | (v << 16) | (v << 8) | v);
+            }
+        }
+        return out;
     }
 }

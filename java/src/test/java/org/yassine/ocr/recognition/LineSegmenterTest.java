@@ -37,6 +37,17 @@ class LineSegmenterTest {
     }
 
     @Test
+    void notebookRulingIsNotTakenForLinesOfText() throws Exception {
+        // ruling under every line of writing, on the empty rows above and below, plus a margin line
+        LineSegmenter.Result result = segmenter.segment(TestPages.page(SIX, 30, 2.0, true));
+        assertEquals(6, result.lines().size());
+        for (LineSegmenter.Line line : result.lines()) {
+            int height = line.image().getHeight();
+            assertTrue(height < 2.2 * TestPages.LINE_HEIGHT, "line height " + height);
+        }
+    }
+
+    @Test
     void aBlankPageHasNoLines() {
         BufferedImage blank = new BufferedImage(1200, 1600, BufferedImage.TYPE_INT_RGB);
         for (int y = 0; y < 1600; y++) {

@@ -10,8 +10,14 @@
   "output": "log_probs",
   "correction": {
     "maxDistance": 2,
-    "bonus": 6,
-    "prior": 0.25,
+    "bonus": 8,
+    "prior": 0.5,
     "keepKnown": false
+  },
+  "lexicon": {
+    "iamTrainWords": 6694,
+    "englishWords": 100000,
+    "total": 100380,
+    "source": "IAM train transcriptions + wordlist_en.txt (wordfreq, CC BY-SA 4.0)"
   }
 }

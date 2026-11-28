@@ -1,6 +1,6 @@
 """
 Step 6 - Dictionary-based word correction, scored by the model's own probabilities.
-Run:  python correct.py        (CPU, about 5-10 minutes: runs the model on validation + test once)
+Run:  python correct.py        (CPU, about 15-20 minutes: tries 4 dictionary sizes on validation, then test once)
 
 For every word the model reads:
   1. find dictionary words within edit distance 1-2 of it        (SymSpell-style "deletes" index)
@@ -9,9 +9,10 @@ For every word the model reads:
   3. score = log P(candidate | columns) + BONUS if it is a real word + PRIOR * log(word frequency)
   4. keep the best one - the original reading is always a candidate, so unknown names can still win
 
-The dictionary is built from the TRAIN transcriptions only (no peeking at test).
-BONUS / PRIOR / MAX_DISTANCE are tuned on VALIDATION, then the test score is measured once.
-Writes model/lexicon.txt (for the Java app) and docs/correction.json.
+The dictionary = the words of the TRAIN transcriptions (no peeking at test) + the N most frequent English
+words of model/wordlist_en.txt (wordfreq, CC BY-SA 4.0). N, BONUS, PRIOR and KEEP_KNOWN are tuned on
+VALIDATION, then the test score is measured once.
+Writes model/lexicon.txt (for the Java app), the settings into model/model_info.json, and docs/correction.json.
 """
 import json
 import math
@@ -29,6 +30,8 @@ from ocr_model import preprocess, to_batch
 
 BLANK = 0
 MIN_COUNT = 1                 # a word must appear this many times in train to enter the dictionary
+ENGLISH_SIZES = (0, 20_000, 50_000, 100_000)   # how many common English words to add (0 = IAM train words only)
+MAX_DISTANCE = 2              # edits allowed between the word read and a dictionary word (2 beat 1 before)
 WORD = re.compile(r"^([^A-Za-z]*)([A-Za-z]+(?:'[A-Za-z]+)?)([^A-Za-z]*)$")   # punctuation | core | punctuation
 MIXED = re.compile(r"[a-z][A-Z]")   # "wMy": a capital after a small letter = usually a misread quote/mark, not a word
 
@@ -43,6 +46,28 @@ def build_lexicon(texts):
             if m:
                 counts[m.group(2).lower()] += 1
     return {w: c for w, c in counts.items() if c >= MIN_COUNT}
+
+
+def load_wordlist(n):
+    """Top n words of model/wordlist_en.txt as {word: occurrences per million}."""
+    words = {}
+    if n == 0:
+        return words
+    with open(MODEL_DIR / "wordlist_en.txt") as f:
+        for line in f:
+            word, per_million = line.rstrip("\n").split("\t")
+            words[word] = float(per_million)
+            if len(words) == n:
+                break
+    return words
+
+
+def merge(iam, english):
+    """One count per word on a common scale: IAM train count + occurrences per million in English text."""
+    merged = dict(iam)
+    for word, per_million in english.items():
+        merged[word] = merged.get(word, 0) + max(1, round(per_million))
+    return merged
 
 
 def deletes(word, depth):
@@ -204,41 +229,54 @@ def prepare_split(name, model, charset, char_index, lexicon, spell):
 def main():
     model, charset = load_model()
     char_index = {c: i + 1 for i, c in enumerate(charset)}
+    iam = build_lexicon(load_split("train")["text"])
+    print(f"IAM train transcriptions: {len(iam):,} words")
 
-    lexicon = build_lexicon(load_split("train")["text"])
-    print(f"dictionary: {len(lexicon):,} words from the train transcriptions")
+    validation = load_split("validation")
+    val_truths = validation["text"]
+    t0 = time.perf_counter()
+    val_outputs = model_outputs(model, validation)
+    print(f"validation: model run on {len(val_outputs)} lines in {time.perf_counter() - t0:.0f} s")
 
-    results = {"lexicon_words": len(lexicon), "grid": []}
-    best = None
-    prepared = {}
-    for max_distance in (1, 2):
-        spell = SymSpell(lexicon, max_distance)
-        print(f"\nmax edit distance {max_distance}:")
-        lines, truths = prepare_split("validation", model, charset, char_index, lexicon, spell)
-        prepared[max_distance] = spell
-        base = score([as_read(l) for l in lines], truths) if max_distance == 1 else base
-        if max_distance == 1:
-            print(f"  validation greedy           CER {base[0]:6.2%}  WER {base[1]:6.2%}")
+    results = {"grid": [], "sizes": []}
+    best, base = None, None
+    for size in ENGLISH_SIZES:
+        lexicon = merge(iam, load_wordlist(size))
+        t0 = time.perf_counter()
+        spell = SymSpell(lexicon, MAX_DISTANCE)
+        lines = [prepare_line(lp, charset, char_index, lexicon, spell) for lp in val_outputs]
+        seconds = time.perf_counter() - t0
+        if base is None:
+            base = score([as_read(l) for l in lines], val_truths)
+            print(f"\nvalidation, model alone: CER {base[0]:6.2%}  WER {base[1]:6.2%}\n")
+        top = None
         for bonus in (0, 1, 2, 3, 4, 5, 6, 8, 10):
             for prior in (0.0, 0.25, 0.5, 1.0):
                 for keep_known in (False, True):
-                    cer, wer = score([choose(l, bonus, prior, keep_known) for l in lines], truths)
-                    results["grid"].append({"max_distance": max_distance, "bonus": bonus, "prior": prior,
-                                            "keep_known": keep_known, "cer": cer, "wer": wer})
-                    if best is None or cer < best["cer"]:
-                        best = results["grid"][-1]
-        for keep_known in (False, True):
-            top = min((g for g in results["grid"] if g["max_distance"] == max_distance
-                       and g["keep_known"] == keep_known), key=lambda g: g["cer"])
-            label = "keep real words" if keep_known else "may change real words"
-            print(f"  best ({label:<21}): bonus {top['bonus']}, prior {top['prior']}  "
-                  f"CER {top['cer']:6.2%}  WER {top['wer']:6.2%}")
+                    cer, wer = score([choose(l, bonus, prior, keep_known) for l in lines], val_truths)
+                    row = {"english_words": size, "lexicon_words": len(lexicon), "max_distance": MAX_DISTANCE,
+                           "bonus": bonus, "prior": prior, "keep_known": keep_known, "cer": cer, "wer": wer}
+                    results["grid"].append(row)
+                    if top is None or cer < top["cer"]:
+                        top = row
+        oov = sum(1 for t in val_truths for tok in t.split()
+                  if (m := WORD.match(tok)) and m.group(2).lower() not in lexicon)
+        total = sum(1 for t in val_truths for tok in t.split() if WORD.match(tok))
+        results["sizes"].append({**top, "val_oov_rate": oov / total, "seconds": seconds})
+        label = "IAM words only" if size == 0 else f"IAM + {size:,} English"
+        print(f"  {label:<22} {len(lexicon):>7,} words  missing {oov / total:5.1%}  "
+              f"best: bonus {top['bonus']:>2}, prior {top['prior']:.2f}, keep real words {str(top['keep_known']):<5}  "
+              f"CER {top['cer']:6.2%}  WER {top['wer']:6.2%}   ({seconds:.0f} s)")
+        if best is None or top["cer"] < best["cer"]:
+            best = top
 
     print(f"\nchosen on validation: {best}")
     results["validation"] = {"greedy_cer": base[0], "greedy_wer": base[1], **best}
 
-    # the test set is scored ONCE, with the settings chosen above
-    lines, truths = prepare_split("test", model, charset, char_index, lexicon, prepared[best["max_distance"]])
+    # the test set is scored ONCE, with the dictionary and settings chosen above
+    lexicon = merge(iam, load_wordlist(best["english_words"]))
+    spell = SymSpell(lexicon, MAX_DISTANCE)
+    lines, truths = prepare_split("test", model, charset, char_index, lexicon, spell)
     g_cer, g_wer = score([as_read(l) for l in lines], truths)
     corrected = [choose(l, best["bonus"], best["prior"], best["keep_known"]) for l in lines]
     c_cer, c_wer = score(corrected, truths)
@@ -251,8 +289,8 @@ def main():
     total = sum(1 for t in truths for tok in t.split() if WORD.match(tok))
     results["test"] |= {"greedy_cer": g_cer, "greedy_wer": g_wer, "corrected_cer": c_cer,
                        "corrected_wer": c_wer, "oov_rate": oov / total}
-    print(f"\nTEST  greedy     CER {g_cer:6.2%}  WER {g_wer:6.2%}")
-    print(f"TEST  corrected  CER {c_cer:6.2%}  WER {c_wer:6.2%}")
+    print(f"\nTEST  model alone CER {g_cer:6.2%}  WER {g_wer:6.2%}")
+    print(f"TEST  corrected   CER {c_cer:6.2%}  WER {c_wer:6.2%}")
     print(f"      {oov / total:.1%} of test words are not in the dictionary (they can only be read, never 'fixed')")
 
     shown = 0
@@ -269,6 +307,8 @@ def main():
     info = json.loads(info_path.read_text())
     info["correction"] = {"maxDistance": best["max_distance"], "bonus": best["bonus"], "prior": best["prior"],
                           "keepKnown": best["keep_known"]}
+    info["lexicon"] = {"iamTrainWords": len(iam), "englishWords": best["english_words"], "total": len(lexicon),
+                       "source": "IAM train transcriptions + wordlist_en.txt (wordfreq, CC BY-SA 4.0)"}
     info_path.write_text(json.dumps(info, indent=2))
     (DOCS / "correction.json").write_text(json.dumps(results, indent=2))
     print("\nsaved model/lexicon.txt, docs/correction.json, settings in model/model_info.json")

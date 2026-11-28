@@ -40,18 +40,47 @@ public final class WordCorrector {
     private final int blank;
     private final Settings settings;
     private final Map<String, Integer> lexicon;
-    private final Map<String, List<String>> index = new HashMap<>();
+
+    /**
+     * The "deletes" index, compact: for every dictionary word and every string reachable from it by deleting
+     * up to maxDistance letters, one long = 44-bit fingerprint of that string | 20-bit word number. Sorted,
+     * so all words sharing a string are found by binary search. (~35 MB for 100k words instead of ~390 MB
+     * as a HashMap.) A fingerprint collision can only add a candidate, and every candidate is then checked
+     * with a real edit distance, so it can never give a wrong answer.
+     */
+    private final String[] words;
+    private final long[] index;
+    private static final int ID_BITS = 20;
 
     public WordCorrector(String charset, int blank, Settings settings, Map<String, Integer> lexicon) {
         this.charset = charset;
         this.blank = blank;
         this.settings = settings;
         this.lexicon = lexicon;
-        for (String word : lexicon.keySet()) {
-            for (String d : deletes(word, settings.maxDistance())) {
-                index.computeIfAbsent(d, k -> new ArrayList<>()).add(word);
+        if (lexicon.size() >= (1 << ID_BITS)) {
+            throw new IllegalArgumentException("dictionary too large: " + lexicon.size() + " words");
+        }
+        this.words = lexicon.keySet().toArray(String[]::new);
+        long[] entries = new long[words.length * 8];
+        int n = 0;
+        for (int id = 0; id < words.length; id++) {
+            for (String d : deletes(words[id], settings.maxDistance())) {
+                if (n == entries.length) entries = java.util.Arrays.copyOf(entries, n * 2);
+                entries[n++] = (fingerprint(d) << ID_BITS) | id;
             }
         }
+        this.index = java.util.Arrays.copyOf(entries, n);
+        java.util.Arrays.sort(this.index);
+    }
+
+    /** 44-bit FNV-1a hash of a string. */
+    static long fingerprint(String s) {
+        long h = 0xcbf29ce484222325L;
+        for (int i = 0; i < s.length(); i++) {
+            h ^= s.charAt(i);
+            h *= 0x100000001b3L;
+        }
+        return h >>> (64 - 44);
     }
 
     /** model/lexicon.txt: one "word<TAB>count" per line, written by correct.py from the train transcriptions. */
@@ -120,17 +149,32 @@ public final class WordCorrector {
 
     /** Two words within distance d share a string reachable by <= d deletions from both. */
     List<String> candidates(String word) {
-        Set<String> found = new HashSet<>();
+        Set<Integer> found = new HashSet<>();
         for (String d : deletes(word, settings.maxDistance())) {
-            found.addAll(index.getOrDefault(d, List.of()));
+            long key = fingerprint(d);
+            int i = lowerBound(key << ID_BITS);
+            while (i < index.length && (index[i] >>> ID_BITS) == key) {
+                found.add((int) (index[i] & ((1 << ID_BITS) - 1)));
+                i++;
+            }
         }
         List<String> close = new ArrayList<>();
-        for (String w : found) {
-            if (editDistance(w, word) <= settings.maxDistance()) {   // the index over-generates
-                close.add(w);
+        for (int id : found) {
+            if (editDistance(words[id], word) <= settings.maxDistance()) {   // the index over-generates
+                close.add(words[id]);
             }
         }
         return close;
+    }
+
+    /** First position in the sorted index whose value is >= v. */
+    private int lowerBound(long v) {
+        int lo = 0, hi = index.length;
+        while (lo < hi) {
+            int mid = (lo + hi) >>> 1;
+            if (index[mid] < v) lo = mid + 1; else hi = mid;
+        }
+        return lo;
     }
 
     static Set<String> deletes(String word, int depth) {
